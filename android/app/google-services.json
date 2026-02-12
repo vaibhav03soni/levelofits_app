@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1066595427530",
+    "project_id": "levelofit",
+    "storage_bucket": "levelofit.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1066595427530:android:c9b6e15d4be9a8c0da8033",
+        "android_client_info": {
+          "package_name": "com.example.levelofit_apk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBa7eCG9RsKk8EQdployKSpnR1S5hzwDTI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
